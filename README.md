@@ -45,7 +45,7 @@ Run Locally
 
 Start the API:
 
-uvicorn api:app –reload
+uvicorn api:app –-reload
 
 Then open in your browser:
 
